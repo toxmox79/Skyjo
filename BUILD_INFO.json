@@ -1,0 +1,11 @@
+{
+  "app": "SKYJO Punkteblock",
+  "build": "1.0.0",
+  "generated_at_utc": "2026-08-30T15:41:32Z",
+  "cache": "skyjo-scoreblock-v1-0",
+  "players_min": 2,
+  "players_max": 8,
+  "end_threshold": 100,
+  "finisher_rule": "positive score doubles if finisher is not strictly lowest",
+  "share_png": true
+}

@@ -1,0 +1,7 @@
+SKYJO Punkteblock
+Build: 1.0.0
+Erstellt: 2026-08-30T15:41:32Z
+Cache: skyjo-scoreblock-v1-0
+Spieler: 2 bis 8
+Spielende: ab 100 Punkten
+Beenderregel: positive Punkte verdoppeln, falls nicht allein niedrigster Rundenscore
